@@ -5,7 +5,7 @@
 Third-Year MEng Group Research Project | 2025–2026  
 Supervisor: Dr Pete Lally
 
-![Final prototype](images/prototype.jpg)
+![Final prototype](images/device_prototype.png)
 
 ## Project Overview
 
@@ -39,7 +39,7 @@ validation under operational imaging conditions is required.
 
 ## Device Design
 
-![CAD assembly](images/cad_assembly.png)
+![CAD assembly](images/cad_design.png)
 
 The device consists of two integrated mechanical subsystems:
 
@@ -64,7 +64,7 @@ FDM additive manufacturing and CNC-machined polymer components.
 
 ### Force-Displacement Characterisation
 
-![Force-displacement results](images/force_displacement.png)
+![Force-displacement results](images/force_displacement_graph.png)
 
 Resistance-band configurations were experimentally characterised
 to investigate stiffness, force output and measurement
@@ -72,7 +72,7 @@ repeatability.
 
 ### MRI Compatibility
 
-![MRI testing](images/mri_setup.jpg)
+![MRI testing](images/phantom_testing.png)
 
 Preliminary phantom imaging was conducted in a 3 T MRI scanner
 to assess observable device-induced imaging artefacts.
