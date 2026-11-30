@@ -72,7 +72,7 @@ repeatability.
 
 ### MRI Compatibility
 
-![MRI testing](images/device_mri.jpg)
+![MRI testing](images/phantom_testing.png)
 
 Preliminary phantom imaging was conducted in a 3 T MRI scanner
 to assess observable device-induced imaging artefacts.
